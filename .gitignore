@@ -1,0 +1,2 @@
+# local secret config (do not commit)
+src/config.local.js
